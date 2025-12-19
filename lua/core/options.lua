@@ -1,0 +1,20 @@
+vim.wo.number = true
+vim.o.relativenumber = true
+vim.o.clipboard = 'unnamedplus'
+vim.o.wrap =false
+vim.o.linebreak = true
+vim.o.tabstop = 4
+vim.o.softtabstop = 0
+vim.o.expandtab = true
+vim.o.shiftwidth = 4
+vim.o.mouse = 'a' -- enable mouse mode
+vim.o.ignorecase = true
+vim.o.smartcase = true
+vim.o.breakindent = true
+vim.o.undofile = true
+vim.o.inccommand = 'split' -- Preview substitutions live, as you type!
+vim.o.cursorline = true -- Show which line your cursor is on
+vim.o.splitright = true
+vim.o.splitbelow = true
+vim.opt.termguicolors = true
+
